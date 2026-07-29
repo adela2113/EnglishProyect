@@ -1,0 +1,21 @@
+# ── AirPhonics: dependencias ────────────────────────────────────────────
+#
+# IMPORTANTE sobre mediapipe:
+# A partir de la version 0.10.31, Google ELIMINO la API clasica
+# "mp.solutions.hands" (la usada en este proyecto) en favor de la nueva
+# API "Tasks". Si instalas una version mas nueva sin fijar, el programa
+# fallara con:  AttributeError: module 'mediapipe' has no attribute 'solutions'
+# Por eso fijamos una version anterior, confirmada como funcional.
+mediapipe==0.10.21
+
+opencv-python>=4.8,<5
+pygame>=2.5,<3
+pyttsx3>=2.90,<3
+numpy>=1.24,<2.1
+
+# ── Soporte opcional para adjuntar archivos .docx y .pdf ───────────────
+# Si no las instalas, el programa sigue funcionando normal con .txt;
+# simplemente avisa por consola que falta el paquete si intentas abrir
+# un .docx o .pdf sin tenerlas instaladas.
+python-docx>=1.1,<2
+pypdf>=4.0,<6
